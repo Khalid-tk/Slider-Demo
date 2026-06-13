@@ -33,7 +33,7 @@ public class HelloApplication extends Application {
         slider3 = new Slider(2000, 2100,2022);
         slider3.setMajorTickUnit(50);
         slider3.setMinorTickCount(49);
-        slider3.setShowTickMarks(true);
+        slider3.setShowTickLabels(true);
         slider3.setSnapToTicks(true);
 
         slider1.valueProperty().addListener( e -> sliderValueChanged(slider1));
